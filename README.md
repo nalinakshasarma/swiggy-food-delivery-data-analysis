@@ -129,11 +129,11 @@ The following KPIs were calculated to summarize overall customer activity, order
 | Repeat Customer Rate | 14.26% | (Customers with Multiple Orders / Unique Customers) × 100 |
 
 
-## 7. Dashboard Preview
+## 7. Dashboard Preview (AI Generated)
 
 ![Swiggy Food Delivery Analytics Dashboard](screenshots/Swiggy%20Food%20Delivery%20Analytics%20Dashboard.png)
 
-*Project preview highlighting key business metrics, customer preferences, food category performance and ordering trends.*
+*AI generated Project preview highlighting key business metrics, customer preferences, food category performance and ordering trends.*
 
 ## 8. Key Findings
 
