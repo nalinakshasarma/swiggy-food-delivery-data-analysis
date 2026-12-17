@@ -131,7 +131,7 @@ The following KPIs were calculated to summarize overall customer activity, order
 
 ## 7. Dashboard Preview
 
-![Swiggy Food Delivery Analytics Dashboard](screenshots/Swiggy Food Delivery Analytics Dashboard.png)
+![Swiggy Food Delivery Analytics Dashboard](screenshots/Swiggy%20Food%20Delivery%20Analytics%20Dashboard.png)
 
 *Project preview highlighting key business metrics, customer preferences, food category performance and ordering trends.*
 
